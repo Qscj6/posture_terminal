@@ -1,0 +1,25 @@
+# Build artifacts
+posture_terminal
+posture_terminal_host
+*.o
+*.ko
+*.mod.c
+*.mod.o
+Module.symvers
+modules.order
+.tmp_versions/
+sim_frame.bmp
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Office lock & temp files
+~$*
+*.tmp
+*.bak
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
